@@ -1,0 +1,2 @@
+@root:x:0:0:root:/root:/bin/sh
+bob:*:1000:100:Bob,,,:/home/bob:/bin/bash

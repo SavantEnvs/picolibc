@@ -1,0 +1,9 @@
+project: savantenvs/picolibc
+target: strtod
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/strtod/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_strtod
+    libfuzzer: true
+    timeout: 5

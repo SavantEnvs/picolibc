@@ -1,0 +1,9 @@
+project: savantenvs/picolibc
+target: getdate
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/getdate/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_getdate
+    libfuzzer: true
+    timeout: 5

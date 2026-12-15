@@ -1,0 +1,9 @@
+project: savantenvs/picolibc
+target: tz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tz/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tz
+    libfuzzer: true
+    timeout: 5

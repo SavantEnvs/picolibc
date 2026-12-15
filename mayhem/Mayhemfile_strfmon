@@ -1,0 +1,9 @@
+project: savantenvs/picolibc
+target: strfmon
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/strfmon/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_strfmon
+    libfuzzer: true
+    timeout: 5

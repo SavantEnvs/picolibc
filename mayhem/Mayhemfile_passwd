@@ -1,0 +1,9 @@
+project: savantenvs/picolibc
+target: passwd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/passwd/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_passwd
+    libfuzzer: true
+    timeout: 5

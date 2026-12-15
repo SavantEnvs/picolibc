@@ -1,0 +1,9 @@
+project: savantenvs/picolibc
+target: iconv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/iconv/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_iconv
+    libfuzzer: true
+    timeout: 5
